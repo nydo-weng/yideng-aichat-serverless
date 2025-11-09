@@ -1,0 +1,6 @@
+name = "aichat-serverless"
+main = "src/index.ts"
+compatibility_date = "2024-12-20"
+
+[vars]
+# 在 Cloudflare Dashboard 中設定 DEEPSEEK_API_KEY 這類敏感資料的 secret。

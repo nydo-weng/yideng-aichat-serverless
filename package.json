@@ -1,0 +1,25 @@
+{
+  "name": "aichat-serverless",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker GraphQL proxy for YiDeng AI chat",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "graphql",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251109.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.46.0"
+  }
+}
